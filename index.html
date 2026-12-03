@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore o Paraná! Um jogo de tabuleiro para conhecer lugares, curiosidades e belezas do nosso estado.">
+    <meta name="theme-color" content="#153D2B">
+
+    <title>Explore o Paraná! | Uma jornada pelo nosso estado</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="inicio">
+
+    <!-- ======================================
+         CABEÇALHO
+    ======================================= -->
+
+    <header class="header">
+
+        <nav class="navbar" aria-label="Navegação principal">
+
+            <a href="#inicio" class="logo" aria-label="Explore o Paraná - início">
+                <span class="logo-symbol">✳</span>
+
+                <span class="logo-text">
+                    EXPLORE
+                    <strong>O PARANÁ</strong>
+                </span>
+            </a>
+
+            <button
+                class="menu-button"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#sobre">O projeto</a></li>
+                <li><a href="#preparacao">Preparação</a></li>
+                <li><a href="#como-jogar">Como jogar</a></li>
+                <li><a href="#casas">Casas especiais</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+            </ul>
+
+            <a href="#como-jogar" class="nav-cta">
+                Começar a explorar <span>↗</span>
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- ======================================
+             01. HERO — ABERTURA
+        ======================================= -->
+
+        <section class="hero" aria-labelledby="hero-title">
+
+            <div class="hero-background">
+                <span class="hero-orbit orbit-one"></span>
+                <span class="hero-orbit orbit-two"></span>
+                <span class="hero-coordinate">25°25' S — 49°16' W</span>
+            </div>
+
+            <div class="hero-content">
+
+                <div class="hero-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    UMA JORNADA PELO NOSSO ESTADO
+                    <span class="eyebrow-line"></span>
+                </div>
+
+                <h1 id="hero-title">
+                    O Paraná<br>
+                    está esperando<br>
+                    <em>por você.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Descubra paisagens, conheça histórias e embarque
+                    em uma aventura pelo Paraná. Cada casa do tabuleiro
+                    guarda uma nova descoberta.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#como-jogar" class="button-primary">
+                        Descubra como jogar
+                        <span>↗</span>
+                    </a>
+
+                    <a href="#sobre" class="button-text">
+                        Conheça o projeto
+                        <span>↓</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-footer-note">
+                    <span class="hero-footer-number">01 / 06</span>
+                    <span class="hero-footer-line"></span>
+                    <span>UMA EXPERIÊNCIA PARA EXPLORAR</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual">
+
+                <div class="hero-image-label">
+                    <span>MAPA DA EXPEDIÇÃO</span>
+                    <span>PR — BRASIL</span>
+                </div>
+
+                <div class="hero-board-frame">
+    <img
+        src="https://imagetourl.im/api/storage/file?key=anon%2F-%2F8203688696440-0694fb2e-32fe-4470-b215-a51dfe848150-Imagem_do_ChatGPT_3_de_dez._de_2026__12_21_20.jpg"
+        alt="Tabuleiro ilustrado do jogo Explore o Paraná"
+        class="hero-board"
+    >
+</div>
+
+                <div class="hero-stamp">
+                    <span class="stamp-star">✳</span>
+
+                    <span class="stamp-text">
+                        EXPLORE<br>
+                        DESCUBRA<br>
+                        VIVA
+                    </span>
+                </div>
+
+                <div class="hero-floating-card">
+                    <span class="floating-card-icon" aria-hidden="true">⌖</span>
+
+                    <div class="floating-card-content">
+                        <span class="floating-card-label">SEU PRÓXIMO DESTINO</span>
+                        <strong>Paraná, Brasil</strong>
+                    </div>
+                </div>
+
+                <span class="hero-side-caption">
+                    UMA VIAGEM POR TERRAS PARANAENSES
+                </span>
+
+            </div>
+
+            <a href="#sobre" class="hero-bottom" aria-label="Deslize para descobrir">
+                <span>DESLIZE PARA DESCOBRIR</span>
+                <span class="hero-bottom-arrow">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- ======================================
+             02. SOBRE O PROJETO
+        ======================================= -->
+
+        <section class="about-section" id="sobre">
+
+            <div class="section-index">
+                <span>01</span>
+                <span class="index-line"></span>
+                <span>O PROJETO</span>
+            </div>
+
+            <div class="about-layout">
+
+                <div class="about-heading">
+
+                    <span class="section-kicker">MUITO MAIS QUE UM JOGO</span>
+
+                    <h2>
+                        Conhecer um lugar<br>
+                        é também uma<br>
+                        forma de <em>viajar.</em>
+                    </h2>
+
+                    <span class="about-decoration">✳</span>
+
+                </div>
+
+                <div class="about-content">
+
+                    <p class="about-lead">
+                        Prepare-se para uma aventura pelo Paraná!
+                    </p>
+
+                    <p>
+                        O Explore o Paraná! é um jogo de tabuleiro que
+                        convida os participantes a conhecerem diferentes
+                        lugares do estado de uma maneira divertida e
+                        interativa.
+                    </p>
+
+                    <p>
+                        Ao longo do percurso, você encontrará perguntas,
+                        desafios e casas especiais que tornam cada partida
+                        uma experiência diferente.
+                    </p>
+
+                    <div class="about-highlight">
+
+                        <span class="highlight-symbol">✳</span>
+
+                        <div>
+                            <strong>O objetivo da expedição</strong>
+
+                            <p>
+                                Percorrer o tabuleiro, descobrir curiosidades
+                                e ser o primeiro participante a alcançar
+                                a bandeira de chegada!
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-bottom-note">
+                <span>CONHECIMENTO</span>
+                <span>·</span>
+                <span>DESCOBERTA</span>
+                <span>·</span>
+                <span>DIVERSÃO</span>
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             03. PREPARAÇÃO
+        ======================================= -->
+
+        <section class="preparation-section" id="preparacao">
+
+            <div class="section-index">
+                <span>02</span>
+                <span class="index-line"></span>
+                <span>ANTES DA PARTIDA</span>
+            </div>
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-kicker">TUDO PRONTO?</span>
+
+                    <h2>
+                        Antes de partir,<br>
+                        <em>prepare sua expedição.</em>
+                    </h2>
+                </div>
+
+                <p>
+                    Reúna os participantes, organize os materiais
+                    e prepare-se para conhecer o Paraná.
+                </p>
+
+            </div>
+
+
+            <div class="preparation-grid">
+
+                <article class="prep-card prep-card-featured">
+
+                    <div class="prep-card-top">
+                        <span class="prep-number">01</span>
+                        <span class="prep-icon" aria-hidden="true">👥</span>
+                    </div>
+
+                    <span class="prep-label">PARTICIPANTES</span>
+                    <h3>Reúna a turma</h3>
+
+                    <p>
+                        Convide os participantes para começar
+                        essa aventura pelo Paraná.
+                    </p>
+
+                    <span class="prep-card-decoration">✳</span>
+
+                </article>
+
+
+                <article class="prep-card">
+
+                    <div class="prep-card-top">
+                        <span class="prep-number">02</span>
+                        <span class="prep-icon" aria-hidden="true">♟</span>
+                    </div>
+
+                    <span class="prep-label">PEÇAS</span>
+                    <h3>Escolha seu peão</h3>
+
+                    <p>
+                        Cada participante deve escolher uma peça
+                        para representar sua jornada.
+                    </p>
+
+                </article>
+
+
+                <article class="prep-card">
+
+                    <div class="prep-card-top">
+                        <span class="prep-number">03</span>
+                        <span class="prep-icon" aria-hidden="true">🗺️</span>
+                    </div>
+
+                    <span class="prep-label">TABULEIRO</span>
+                    <h3>Encontre a partida</h3>
+
+                    <p>
+                        Posicione todos os peões na casa amarela
+                        de início, no canto inferior esquerdo.
+                    </p>
+
+                </article>
+
+
+                <article class="prep-card">
+
+                    <div class="prep-card-top">
+                        <span class="prep-number">04</span>
+                        <span class="prep-icon" aria-hidden="true">🎲</span>
+                    </div>
+
+                    <span class="prep-label">MATERIAIS</span>
+                    <h3>Organize tudo</h3>
+
+                    <p>
+                        Separe o dado e deixe as cartas de perguntas
+                        prontas para serem utilizadas.
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <div class="preparation-bottom">
+                <span class="preparation-bottom-icon">✳</span>
+
+                <p>
+                    Tudo preparado? Então é hora de começar
+                    a explorar!
+                </p>
+
+                <span class="preparation-bottom-tag">PRONTO PARA PARTIR</span>
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             04. COMO JOGAR
+        ======================================= -->
+
+        <section class="how-section" id="como-jogar">
+
+            <div class="section-index">
+                <span>03</span>
+                <span class="index-line"></span>
+                <span>GUIA DA EXPEDIÇÃO</span>
+            </div>
+
+            <div class="how-heading">
+
+                <span class="section-kicker">AS REGRAS DA JORNADA</span>
+
+                <h2>
+                    Cada rodada<br>
+                    é uma <em>descoberta.</em>
+                </h2>
+
+                <p>
+                    Entenda como funciona a partida e acompanhe
+                    cada etapa do percurso.
+                </p>
+
+            </div>
+
+
+            <div class="turn-layout">
+
+                <div class="turn-intro">
+
+                    <div class="turn-intro-top">
+                        <span class="turn-intro-label">COMO FUNCIONA</span>
+                        <span class="turn-intro-symbol">↗</span>
+                    </div>
+
+                    <span class="turn-big-number">04</span>
+
+                    <h3>Etapas de uma rodada</h3>
+
+                    <p>
+                        Cada participante deve seguir a sequência
+                        de sua rodada para continuar avançando
+                        pelo tabuleiro.
+                    </p>
+
+                    <div class="turn-intro-bottom">
+                        <span>LEIA COM ATENÇÃO</span>
+                        <span>✳</span>
+                    </div>
+
+                </div>
+
+
+                <div class="turn-steps">
+
+                    <article class="turn-step">
+                        <span class="turn-step-number">01</span>
+
+                        <div class="turn-step-content">
+                            <span class="turn-step-icon" aria-hidden="true">🃏</span>
+                            <h3>Retire uma carta</h3>
+
+                            <p>
+                                O turno de cada jogador começa com
+                                a retirada de uma carta de pergunta.
+                            </p>
+                        </div>
+                    </article>
+
+
+                    <article class="turn-step">
+                        <span class="turn-step-number">02</span>
+
+                        <div class="turn-step-content">
+                            <span class="turn-step-icon" aria-hidden="true">💡</span>
+                            <h3>Responda à pergunta</h3>
+
+                            <p>
+                                Se acertar, você poderá lançar o dado.
+                                Se errar, permanecerá na mesma casa
+                                e passará a vez.
+                            </p>
+                        </div>
+                    </article>
+
+
+                    <article class="turn-step">
+                        <span class="turn-step-number">03</span>
+
+                        <div class="turn-step-content">
+                            <span class="turn-step-icon" aria-hidden="true">🎲</span>
+                            <h3>Lance o dado</h3>
+
+                            <p>
+                                Com a resposta correta, lance o dado
+                                e avance o número de casas indicado.
+                            </p>
+                        </div>
+                    </article>
+
+
+                    <article class="turn-step">
+                        <span class="turn-step-number">04</span>
+
+                        <div class="turn-step-content">
+                            <span class="turn-step-icon" aria-hidden="true">🧭</span>
+                            <h3>Confira sua casa</h3>
+
+                            <p>
+                                Depois de avançar, verifique se caiu
+                                em uma casa especial e siga a instrução
+                                correspondente.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+
+            <div class="turn-warning">
+                <span class="warning-icon">!</span>
+
+                <p>
+                    <strong>Importante:</strong> responder incorretamente
+                    significa permanecer na mesma posição e passar
+                    a vez para o próximo participante.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             05. CASAS ESPECIAIS
+        ======================================= -->
+
+        <section class="houses-section" id="casas">
+
+            <div class="section-index">
+                <span>04</span>
+                <span class="index-line"></span>
+                <span>O CAMINHO</span>
+            </div>
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-kicker">ATENÇÃO AO PERCURSO</span>
+
+                    <h2>
+                        Nem toda casa<br>
+                        é uma casa <em>comum.</em>
+                    </h2>
+                </div>
+
+                <p>
+                    Algumas casas possuem instruções especiais
+                    que podem mudar o rumo da sua jornada.
+                </p>
+
+            </div>
+
+
+            <div class="houses-grid">
+
+                <article class="house-card house-blue">
+                    <div class="house-card-top">
+                        <span class="house-color-label">CASA AZUL</span>
+                        <span class="house-symbol">↑</span>
+                    </div>
+
+                    <div class="house-card-content">
+                        <span class="house-movement">+02 CASAS</span>
+                        <h3>Avance duas casas</h3>
+
+                        <p>
+                            Uma oportunidade de seguir mais
+                            rapidamente pelo percurso.
+                        </p>
+                    </div>
+
+                    <span class="house-card-number">01</span>
+                </article>
+
+
+                <article class="house-card house-green">
+                    <div class="house-card-top">
+                        <span class="house-color-label">CASA VERDE</span>
+                        <span class="house-symbol">↗</span>
+                    </div>
+
+                    <div class="house-card-content">
+                        <span class="house-movement">+03 CASAS</span>
+                        <h3>Avance três casas</h3>
+
+                        <p>
+                            Um grande impulso para continuar
+                            sua exploração.
+                        </p>
+                    </div>
+
+                    <span class="house-card-number">02</span>
+                </article>
+
+
+                <article class="house-card house-red">
+                    <div class="house-card-top">
+                        <span class="house-color-label">CASA VERMELHA</span>
+                        <span class="house-symbol">↓</span>
+                    </div>
+
+                    <div class="house-card-content">
+                        <span class="house-movement">-01 CASA</span>
+                        <h3>Volte uma casa</h3>
+
+                        <p>
+                            Um pequeno desvio no caminho.
+                            Retorne uma posição.
+                        </p>
+                    </div>
+
+                    <span class="house-card-number">03</span>
+                </article>
+
+
+                <article class="house-card house-orange">
+                    <div class="house-card-top">
+                        <span class="house-color-label">CASA LARANJA</span>
+                        <span class="house-symbol">↙</span>
+                    </div>
+
+                    <div class="house-card-content">
+                        <span class="house-movement">-02 CASAS</span>
+                        <h3>Volte duas casas</h3>
+
+                        <p>
+                            É hora de retornar duas posições
+                            no tabuleiro.
+                        </p>
+                    </div>
+
+                    <span class="house-card-number">04</span>
+                </article>
+
+
+                <article class="house-card house-purple">
+                    <div class="house-card-top">
+                        <span class="house-color-label">CASA ROXA</span>
+                        <span class="house-symbol">✦</span>
+                    </div>
+
+                    <div class="house-card-content">
+                        <span class="house-movement">PAUSA</span>
+                        <h3>Perca a próxima vez</h3>
+
+                        <p>
+                            Você deverá ficar uma rodada sem jogar
+                            antes de continuar.
+                        </p>
+                    </div>
+
+                    <span class="house-card-number">05</span>
+                </article>
+
+
+                <article class="house-card house-yellow">
+                    <div class="house-card-top">
+                        <span class="house-color-label">CASA AMARELA</span>
+                        <span class="house-symbol">⇄</span>
+                    </div>
+
+                    <div class="house-card-content">
+                        <span class="house-movement">TROCA</span>
+                        <h3>Troque de posição</h3>
+
+                        <p>
+                            Escolha outro participante e troque
+                            de posição com ele.
+                        </p>
+                    </div>
+
+                    <span class="house-card-number">06</span>
+                </article>
+
+            </div>
+
+
+            <div class="houses-legend">
+                <span class="legend-symbol">✳</span>
+
+                <p>
+                    Lembre-se: ao cair em uma casa especial,
+                    siga sua instrução antes de passar a vez.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             06. CARTAS DE PERGUNTAS
+        ======================================= -->
+
+        <section class="cards-section" id="cartas">
+
+            <div class="section-index">
+                <span>05</span>
+                <span class="index-line"></span>
+                <span>CONHECIMENTO EM JOGO</span>
+            </div>
+
+            <div class="cards-layout">
+
+                <div class="cards-visual">
+
+                    <span class="cards-orbit"></span>
+
+                    <div class="question-card-back">
+                        <span class="question-card-pattern">✳</span>
+
+                        <span class="question-card-brand">
+                            EXPLORE<br>
+                            O PARANÁ
+                        </span>
+
+                        <span class="question-card-bottom">
+                            CARTAS DE PERGUNTAS
+                        </span>
+                    </div>
+
+                    <div class="question-card-front">
+                        <span class="card-front-label">DESAFIO DA VEZ</span>
+                        <span class="card-front-symbol">?</span>
+
+                        <span class="card-front-text">
+                            O QUE VOCÊ<br>
+                            SABE SOBRE<br>
+                            O PARANÁ?
+                        </span>
+
+                        <span class="card-front-footer">
+                            TESTE SEUS CONHECIMENTOS
+                        </span>
+                    </div>
+
+                    <span class="cards-decoration cards-decoration-one">✳</span>
+                    <span class="cards-decoration cards-decoration-two">✦</span>
+
+                </div>
+
+
+                <div class="cards-content">
+
+                    <span class="section-kicker">CURIOSIDADE EM CADA CARTA</span>
+
+                    <h2>
+                        Conhecimento<br>
+                        que movimenta<br>
+                        <em>o jogo.</em>
+                    </h2>
+
+                    <p>
+                        As cartas de perguntas fazem parte de todas
+                        as rodadas. Elas são o primeiro desafio
+                        de cada participante.
+                    </p>
+
+                    <div class="card-rule">
+                        <span class="card-rule-icon correct-icon">✓</span>
+
+                        <div>
+                            <strong>Resposta correta</strong>
+
+                            <p>
+                                Você pode lançar o dado e avançar
+                                pelo tabuleiro.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="card-rule">
+                        <span class="card-rule-icon incorrect-icon">×</span>
+
+                        <div>
+                            <strong>Resposta incorreta</strong>
+
+                            <p>
+                                Você permanece onde está e passa
+                                a vez para o próximo jogador.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             07. DESTINOS DO PARANÁ
+        ======================================= -->
+
+        <section class="destinations-section" id="destinos">
+
+            <div class="section-index">
+                <span>06</span>
+                <span class="index-line"></span>
+                <span>DESTINOS DA JORNADA</span>
+            </div>
+
+
+            <div class="destinations-heading">
+
+                <div>
+                    <span class="section-kicker">UM ESTADO, MUITAS DESCOBERTAS</span>
+
+                    <h2>
+                        Lugares que fazem<br>
+                        o Paraná <em>extraordinário.</em>
+                    </h2>
+                </div>
+
+                <p>
+                    Conheça alguns dos lugares que inspiram
+                    nossa jornada pelo estado.
+                </p>
+
+            </div>
+
+
+            <div class="places-grid">
+
+                <article class="place-card place-iguacu">
+
+                    <div class="place-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Cataratas_do_Igua%C3%A7u_%282022%29.jpg"
+                            alt="Cataratas do Iguaçu"
+                            loading="lazy"
+                        >
+
+                        <span class="place-number">01</span>
+                        <span class="place-image-tag">NATUREZA</span>
+                    </div>
+
+                    <div class="place-info">
+                        <span class="place-location">FOZ DO IGUAÇU</span>
+                        <h3>Cataratas do Iguaçu</h3>
+
+                        <p>
+                            Uma das paisagens naturais mais
+                            impressionantes do Brasil.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="place-card place-serra">
+
+                    <div class="place-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/b/b3/Serra_do_Mar_-_Primavera_em_Morretes-PR.jpg"
+                            alt="Serra do Mar paranaense"
+                            loading="lazy"
+                        >
+
+                        <span class="place-number">02</span>
+                        <span class="place-image-tag">PAISAGEM</span>
+                    </div>
+
+                    <div class="place-info">
+                        <span class="place-location">LITORAL DO PARANÁ</span>
+                        <h3>Serra do Mar</h3>
+
+                        <p>
+                            Montanhas, florestas e cenários
+                            marcados pela natureza.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="place-card place-jardim">
+
+                    <div class="place-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Estufa_principal_do_Jardim_Bot%C3%A2nico_de_Curitiba_02.jpg"
+                            alt="Jardim Botânico de Curitiba"
+                            loading="lazy"
+                        >
+
+                        <span class="place-number">03</span>
+                        <span class="place-image-tag">CULTURA E NATUREZA</span>
+                    </div>
+
+                    <div class="place-info">
+                        <span class="place-location">CURITIBA</span>
+                        <h3>Jardim Botânico</h3>
+
+                        <p>
+                            Um dos cartões-postais mais conhecidos
+                            da capital paranaense.
+                        </p>
+                    </div>
+
+                </article>
+
+
+                <article class="place-card place-litoral">
+
+                    <div class="place-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/9/93/Parque_Estadual_Ilha_do_Mel.jpg"
+                            alt="Paisagem do litoral paranaense na Ilha do Mel"
+                            loading="lazy"
+                        >
+
+                        <span class="place-number">04</span>
+                        <span class="place-image-tag">COSTA PARANAENSE</span>
+                    </div>
+
+                    <div class="place-info">
+                        <span class="place-location">LITORAL DO PARANÁ</span>
+                        <h3>Litoral Paranaense</h3>
+
+                        <p>
+                            Praias, ilhas e paisagens que revelam
+                            a diversidade do estado.
+                        </p>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="destinations-footer">
+                <span class="destination-footer-symbol">✳</span>
+
+                <p>
+                    Cada destino tem uma história.
+                    Cada descoberta faz parte da jornada.
+                </p>
+
+                <span class="destination-footer-coordinate">
+                    PARANÁ — BRASIL
+                </span>
+            </div>
+
+        </section>
+
+        <!-- ======================================
+             08. CHEGADA / VITÓRIA
+        ======================================= -->
+
+        <section class="victory-section" id="vitoria">
+
+            <div class="victory-background-mark">FINISH</div>
+
+            <div class="section-index">
+                <span>07</span>
+                <span class="index-line"></span>
+                <span>O GRANDE FINAL</span>
+            </div>
+
+
+            <div class="victory-layout">
+
+                <div class="victory-visual">
+
+                    <div class="victory-circle">
+                        <span class="victory-flag">🏁</span>
+                    </div>
+
+                    <span class="victory-star victory-star-one">✦</span>
+                    <span class="victory-star victory-star-two">✳</span>
+                    <span class="victory-star victory-star-three">✧</span>
+
+                    <div class="victory-stamp">
+                        MISSÃO<br>
+                        CONCLUÍDA
+                    </div>
+
+                </div>
+
+
+                <div class="victory-content">
+
+                    <span class="section-kicker">CHEGOU A HORA!</span>
+
+                    <h2>
+                        Sua jornada<br>
+                        termina na<br>
+                        <em>linha de chegada.</em>
+                    </h2>
+
+                    <p>
+                        A aventura termina quando um dos participantes
+                        consegue alcançar primeiro a bandeira
+                        quadriculada, localizada no canto inferior
+                        direito do tabuleiro.
+                    </p>
+
+                    <div class="victory-rule">
+                        <span class="victory-rule-symbol">🏁</span>
+
+                        <div>
+                            <strong>Como vencer?</strong>
+
+                            <p>
+                                O primeiro participante a chegar
+                                à bandeira é o vencedor da partida!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="victory-message">
+                        <span>✳</span>
+                        Parabéns, explorador! Você completou
+                        sua jornada pelo Paraná.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             09. ENCERRAMENTO
+        ======================================= -->
+
+        <section class="final-section">
+
+            <span class="final-decoration final-decoration-one">✳</span>
+            <span class="final-decoration final-decoration-two">✦</span>
+            <span class="final-decoration final-decoration-three">✧</span>
+
+            <div class="final-content">
+
+                <span class="final-label">FIM DA EXPEDIÇÃO?</span>
+
+                <h2>
+                    O Paraná tem<br>
+                    muito mais para<br>
+                    <em>descobrir.</em>
+                </h2>
+
+                <p>
+                    Prepare os peões, reúna seus amigos
+                    e comece uma nova aventura!
+                </p>
+
+                <a href="#inicio" class="final-button">
+                    VOLTAR AO INÍCIO
+                    <span>↑</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ======================================
+         RODAPÉ
+    ======================================= -->
+
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <a href="#inicio" class="footer-logo">
+
+                <span class="footer-logo-symbol">✳</span>
+
+                <span>
+                    EXPLORE
+                    <strong>O PARANÁ</strong>
+                </span>
+
+            </a>
+
+
+            <p class="footer-description">
+                Uma jornada de conhecimento,
+                descoberta e diversão pelo Paraná.
+            </p>
+
+
+            <a href="#inicio" class="footer-back-top">
+                VOLTAR AO TOPO
+                <span>↑</span>
+            </a>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="current-year">2026</span>
+                EXPLORE O PARANÁ!
+            </span>
+
+            <span>FEITO COM ✳ PARA EXPLORAR O NOSSO ESTADO</span>
+
+            <span>PARANÁ — BRASIL</span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
